@@ -27,6 +27,10 @@ Projekto metu realizuojamas studentų duomenų įvedimas, apdorojimas, grupavima
 
 - Nauja abstraktuota bazinė klasė `Zmogus`, kuria išvedama `Studentas` klasė
 
+## Diegimas
+
+Programai įdiegti paleiskite pateiktą `setup.exe`.
+
 ## Naudojimosi instrukcija
 
 1. Paleisti programą pagal aukščiau pateiktas instrukcijas.

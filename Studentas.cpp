@@ -1,5 +1,6 @@
 #include "Studentas.hpp"
 #include "Papildai.hpp"
+#include "GradeDll.h"
 
 std::istream& Studentas::readStudent(std::istream& is) {
     std::string vardas, pavarde;
@@ -78,11 +79,12 @@ void Studentas::spausdinti (std::ostream& os) const {
 }
 
 double Studentas::vidurkis () {
-    if (nd_.empty()) {vidurkis_val_ = egz_ * .6; return vidurkis_val_;}
-    double galutinis = 0;
-    for (int pazymys : nd_) galutinis += pazymys;
-    galutinis /= nd_.size();
-    vidurkis_val_ = galutinis * .4 + egz_ * .6;
+    // if (nd_.empty()) {vidurkis_val_ = egz_ * .6; return vidurkis_val_;}
+    // double galutinis = 0;
+    // for (int pazymys : nd_) galutinis += pazymys;
+    // galutinis /= nd_.size();
+    // vidurkis_val_ = galutinis * .4 + egz_ * .6;
+    vidurkis_val_ = grade_average_final(nd_.data(), nd_.size(), egz_);
     return vidurkis_val_;
 }
 
